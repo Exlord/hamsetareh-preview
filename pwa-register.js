@@ -1,0 +1,1 @@
+if ("serviceWorker" in navigator && window.isSecureContext) { window.addEventListener("load", () => { navigator.serviceWorker.register("/hamsetareh-preview/sw.js", { scope: "/hamsetareh-preview/", updateViaCache: "none" }).catch(error => console.warn("Offline setup unavailable", error)); }); }
